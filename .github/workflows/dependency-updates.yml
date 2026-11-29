@@ -14,7 +14,7 @@ name: Dependency updates
 
 on:
   schedule:
-    - cron: '10 * * * *' # every day 04:23 UTC. Weekly instead: '23 4 * * 1' (Mondays)
+    - cron: '0 12 * * *' # every day 12:00 UTC. Weekly instead: '23 4 * * 1' (Mondays)
   workflow_dispatch:
     inputs:
       majors:
