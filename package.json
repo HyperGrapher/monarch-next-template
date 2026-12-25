@@ -25,7 +25,7 @@
     "vercel-build": "pnpm run migrate && pnpm run build"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/archivo": "^6.0.0",
     "@gsap/react": "^2.1.2",
     "@payloadcms/db-postgres": "3.97.0",
     "@payloadcms/live-preview-react": "3.97.0",
